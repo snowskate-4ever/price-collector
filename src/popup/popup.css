@@ -1,0 +1,283 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 13px;
+  color: #1a1a1a;
+  background: #f4f6f8;
+}
+
+header {
+  padding: 14px 16px 8px;
+  background: #1e3a5f;
+  color: #fff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.card {
+  margin: 10px 12px;
+  padding: 12px;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.pending-card {
+  border-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.pending-card h2 {
+  color: #92400e;
+}
+
+.pending-card .primary {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.section-head h2 {
+  margin: 0;
+}
+
+.section-head .secondary {
+  padding: 4px 8px;
+  font-size: 11px;
+}
+
+.section-head-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.supplier-meta {
+  color: #64748b;
+  font-size: 11px;
+  margin-top: 2px;
+  line-height: 1.35;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+input[type="url"],
+select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  background: #e2e8f0;
+  color: #1a1a1a;
+}
+
+button.primary {
+  width: 100%;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+}
+
+button.secondary {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.status {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.status.ok {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.status.error {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.status.neutral {
+  background: #f8fafc;
+  color: #475569;
+}
+
+.status.warn {
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.hint {
+  margin: 8px 0;
+  font-size: 11px;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+#progress-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+#progress-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 12px;
+}
+
+.supplier-row-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.supplier-name {
+  font-weight: 500;
+}
+
+.supplier-actions {
+  margin-top: 6px;
+}
+
+button.compact {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+button.primary.compact {
+  width: auto;
+  background: #2563eb;
+  color: #fff;
+}
+
+#progress-list li:last-child {
+  border-bottom: none;
+}
+
+.badge {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-right: 6px;
+}
+
+.badge.pending { background: #e2e8f0; color: #475569; }
+.badge.running { background: #dbeafe; color: #1d4ed8; }
+.badge.success { background: #d1fae5; color: #065f46; }
+.badge.error { background: #fee2e2; color: #991b1b; }
+.badge.warn { background: #fef3c7; color: #92400e; }
+.badge.info { background: #e0e7ff; color: #3730a3; }
+
+.event-log {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 140px;
+  overflow-y: auto;
+  font-size: 11px;
+}
+
+.event-log li {
+  padding: 6px 0;
+  border-bottom: 1px solid #f1f5f9;
+  line-height: 1.35;
+}
+
+.event-log li:last-child {
+  border-bottom: none;
+}
+
+.event-log .log-head {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.event-log .log-time {
+  color: #94a3b8;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.event-log .log-msg {
+  flex: 1;
+  min-width: 0;
+  word-break: break-word;
+}
+
+.event-log .log-detail {
+  margin-top: 2px;
+  color: #64748b;
+  font-size: 10px;
+  word-break: break-word;
+}
+
+footer {
+  padding: 8px 16px 12px;
+  text-align: center;
+}
+
+footer a {
+  color: #2563eb;
+  font-size: 12px;
+}
