@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motocomfort — прайсы</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Сбор прайс-листов</h1>
+      <p class="subtitle">madmdfactory → inbox</p>
+    </header>
+
+    <section class="card">
+      <label for="site-url">URL сайта</label>
+      <input
+        id="site-url"
+        type="url"
+        placeholder="https://motocomfort.ru"
+        autocomplete="url"
+      />
+      <div class="actions">
+        <button id="btn-connect" type="button">Подключить</button>
+        <button id="btn-status" type="button" class="secondary">Проверить</button>
+        <button id="btn-login" type="button" class="secondary">Войти в бэкенд</button>
+      </div>
+      <div id="connection-status" class="status" role="status"></div>
+    </section>
+
+    <section class="card pending-card" id="pending-upload-card" hidden>
+      <h2>Ожидает загрузки</h2>
+      <p id="pending-upload-info" class="supplier-meta"></p>
+      <button id="btn-go-upload" type="button" class="primary">
+        Перейти и загрузить прайс
+      </button>
+      <p class="hint">
+        Откроется Shop-Script motocomfort. Войдите, если потребуется — файл загрузится
+        автоматически. Шаги пишутся в журнал ниже.
+      </p>
+    </section>
+
+    <section class="card">
+      <button id="btn-collect" type="button" class="primary" disabled>
+        Собрать прайсы
+      </button>
+      <p class="hint">
+        Для поставщиков с сайтом: «Перейти на сайт» → пройдите антибот → «Собрать
+        файл прайсов» (в popup или на панели на странице).
+      </p>
+      <input id="local-file-picker" type="file" hidden accept=".csv,.xls,.xlsx,.xml,.zip" />
+      <button id="btn-pick-file" type="button" class="secondary" disabled>
+        Загрузить файл вручную
+      </button>
+      <select id="manual-supplier" disabled></select>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Поставщики</h2>
+        <button id="btn-refresh-suppliers" type="button" class="secondary" disabled>
+          Обновить
+        </button>
+      </div>
+      <ul id="progress-list"></ul>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Журнал</h2>
+        <div class="section-head-actions">
+          <button id="btn-refresh-log" type="button" class="secondary compact">
+            Обновить
+          </button>
+          <button id="btn-clear-log" type="button" class="secondary compact">
+            Очистить
+          </button>
+        </div>
+      </div>
+      <ul id="event-log" class="event-log">
+        <li class="supplier-meta">Пока пусто</li>
+      </ul>
+    </section>
+
+    <footer>
+      <a id="files-link" href="#" target="_blank" rel="noopener">Раздел «Файлы»</a>
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

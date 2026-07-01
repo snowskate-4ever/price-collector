@@ -1,0 +1,9 @@
+{
+  "name": "com.motocomfort.pricelist",
+  "description": "Motocomfort pricelist local file reader",
+  "path": "PLACEHOLDER_PATH",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://EXTENSION_ID_HERE/"
+  ]
+}
